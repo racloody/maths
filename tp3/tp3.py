@@ -1,4 +1,4 @@
-
+"""Plusieurs exercices de maths à executer"""
 def main():
     
     #Dit à l'utilisateur si l'entier donné est pair ou impair
@@ -50,7 +50,7 @@ def main():
 
 
 
-
+    print("Faire ctrl + c pour arrêter le programme.")
     choixfx = int(input("Choisir un programme. 1 pour pair/impair, 2 pour positif/negatif, 3 pour stockage, 4 pour le tri2n : "))
     if choixfx == 1:
         return(pair_impair())
