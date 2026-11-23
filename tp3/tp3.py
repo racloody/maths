@@ -50,15 +50,16 @@ def main():
 
     #Trie trois nombres entiers dans l'ordre croissant
     def tri3n():
-        print("Début de la méthode tri2n")
+        print("Début de la méthode tri3n")
         a = int(input("Veuillez entrer un nombre entier a : "))
         b = int(input("Veuillez entrer un nombre entier b : "))
         c = int(input("Veuillez entrer un nombre entier c : "))
-        if a>b:
-            return (f"{b} <= {a}")
-        elif a<b:
-            return (f"{a} <= {b}")
-
+        if b>a and c>b:
+            return (f"{a} <= {b} <= {c}")
+        elif c>a and b>c:
+            return (f"{a} <= {c} <= {b}")
+        elif a>b and c>a:
+            return (f"{b} <= {a} <= {c}")        
 
         print("Fin de la méthode tri3n")
 
