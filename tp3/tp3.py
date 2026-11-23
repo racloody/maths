@@ -46,12 +46,25 @@ def main():
             return (f"{a} <= {b}")
         elif a==b:
             return (f"{a} = {b}")
+        print("Fin de la méthode tri2n")
+
+    #Trie trois nombres entiers dans l'ordre croissant
+    def tri3n():
+        print("Début de la méthode tri2n")
+        a = int(input("Veuillez entrer un nombre entier a : "))
+        b = int(input("Veuillez entrer un nombre entier b : "))
+        c = int(input("Veuillez entrer un nombre entier c : "))
+        if a>b:
+            return (f"{b} <= {a}")
+        elif a<b:
+            return (f"{a} <= {b}")
+
+
         print("Fin de la méthode tri3n")
 
 
-
     print("Faire ctrl + c pour arrêter le programme.")
-    choixfx = int(input("Choisir un programme. 1 pour pair/impair, 2 pour positif/negatif, 3 pour stockage, 4 pour le tri2n : "))
+    choixfx = int(input("Choisir un programme. 1 pour pair/impair, 2 pour positif/negatif, 3 pour stockage, 4 pour le tri2n, 5 pour le tri3n : "))
     if choixfx == 1:
         return(pair_impair())
     elif choixfx == 2:
@@ -60,6 +73,8 @@ def main():
         print(stockage())
     elif choixfx == 4:
         print(tri2n())
+    elif choixfx == 5:
+        print(tri3n())
     else:
         return ("Aucune fonction sélectionnée !")
 
