@@ -59,7 +59,13 @@ def main():
         elif c>a and b>c:
             return (f"{a} <= {c} <= {b}")
         elif a>b and c>a:
-            return (f"{b} <= {a} <= {c}")        
+            return (f"{b} <= {a} <= {c}")
+        elif c>b and a>c:
+            return (f"{b} <= {c} <= {a}")
+        elif a>c and b>a:
+            return (f"{c} <= {a} <= {b}")
+        elif b>c and a>b:
+            return (f"{c} <= {b} <= {a}")
 
         print("Fin de la méthode tri3n")
 
