@@ -15,7 +15,6 @@ def list_div(n):
             l_div.append(i)
     return l_div
 
-# print(list_div(inpt))
 
 def est_premier(n):
     l_div=[] 
@@ -27,7 +26,7 @@ def est_premier(n):
     else:
         return False
 
-# print(est_premier(inpt))
+print(est_premier(inpt))
 
 def sum_div(n):
     count = 0
